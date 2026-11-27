@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mitrade 快捷 Review"
+  short_description: "输入 review1、review2 或 review3，在 Review 项目新建对应代码审查对话"
+  default_prompt: "使用 $mitrade-review 1，在 Review 项目中新建对话，沿用现有规则审查主工程的未提交改动。"

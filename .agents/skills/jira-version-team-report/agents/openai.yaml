@@ -1,0 +1,9 @@
+interface:
+  display_name: "Jira 团队版本需求与 Bug 统计"
+  short_description: "统计组内版本需求及两端开发，按姓名分段列出需求和 Bug，汇总去重数量及占比"
+  default_prompt: "使用 $jira-version-team-report 统计指定版本组员负责的需求和组内两端开发，按姓名分段输出需求及含待确认缺陷的 Bug，分别附个人 Jira 链接并汇总数量和占比。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "atlassian-rovo"
+      description: "通过 Atlassian Rovo 只读查询项目需求、开发子任务、账号、版本与 Bug 历史经办归属"

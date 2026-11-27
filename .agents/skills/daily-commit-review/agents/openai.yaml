@@ -1,0 +1,4 @@
+interface:
+  display_name: "每日代码提交 Review"
+  short_description: "审查所有分支中本机用户的提交，仅保留最近一次完成记录并按日期复用"
+  default_prompt: "使用 $daily-commit-review 审查所有分支中本机 Git 用户本人的提交，命中已审日期时复用最近一次记录。"

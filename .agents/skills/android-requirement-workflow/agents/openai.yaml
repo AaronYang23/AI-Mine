@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android 需求开发工作流"
+  short_description: "预告改动和新增文件，全部静态 UI 后真机对照设计稿，每任务 Review 无误后提交"
+  default_prompt: "使用 $android-requirement-workflow 处理这个 Android 需求，按已确认范围自动推进，完成后交付最终验收。"

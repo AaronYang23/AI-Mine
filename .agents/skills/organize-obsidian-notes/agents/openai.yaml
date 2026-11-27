@@ -1,0 +1,4 @@
+interface:
+  display_name: "整理 Obsidian 知识"
+  short_description: "将原始文本分类、整理并保存到当前 Obsidian 知识库"
+  default_prompt: "使用 $organize-obsidian-notes 分类整理我提供的文本，并保存到合适的知识库目录。"

@@ -1,0 +1,9 @@
+interface:
+  display_name: "Jira 版本开发工作统计"
+  short_description: "按人员和版本核对 Jira 非 Bug 开发工作，将统计和完整清单导出为静态网页"
+  default_prompt: "使用 $jira-version-work-items 查询指定人员在目标版本的非 Bug 开发工作，核对开发归属及版本依据并导出静态网页。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "atlassian-rovo"
+      description: "通过 Atlassian Rovo 只读查询 Jira 用户、工作项、开发归属与父项版本"
