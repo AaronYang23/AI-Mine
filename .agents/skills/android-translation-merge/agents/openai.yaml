@@ -1,0 +1,3 @@
+interface:
+  display_name: "翻译合并"
+  short_description: "合并工作区的 Android 翻译，恢复遗漏的本地字符串并删除重复定义"

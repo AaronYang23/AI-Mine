@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android App 瘦身专项分析"
+  short_description: "只读审计 Android 包体积、冗余资源、历史代码和构建配置"
+  default_prompt: "用 $android-app-size-audit 审计当前 Android 项目，给出包体积现状、优化项、目标大小和优先处理清单。"
